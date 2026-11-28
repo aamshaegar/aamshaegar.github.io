@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "title": "Michele Colombino (aamshaegar) · Full Stack AI Developer",
+    "description": "Researcher, AI engineer and full-stack developer in Turin. Knowledge Management, Agentic AI, Generative AI and web platforms."
+  },
+  "nav": { "work": "Work", "experience": "Experience", "skills": "Skills", "publications": "Publications", "contact": "Contact", "language": "Language" },
+  "footer": { "builtWith": "built with" },
+  "hero": {
+    "kicker": "Full Stack AI Developer",
+    "aka": "aka",
+    "intro": "Researcher, AI engineer and full-stack developer in Turin. I design and build web applications and AI-based solutions — Java, Python and Spring microservices on the back end, React, Vue and Next.js on the front end. My research focuses on <b>Knowledge Management and Agentic AI</b>: intelligent systems and autonomous agents that organise, search and give value to knowledge.",
+    "email": "Email me",
+    "websites": "Websites I built",
+    "openPhoto": "Open photo",
+    "scroll": "Scroll down"
+  },
+  "stats": [
+    ["8+", "research & dev roles"],
+    ["6", "publications"],
+    ["MSc AI", "University of Turin"]
+  ],
+  "websites": {
+    "title": "Websites I built",
+    "subtitle": "Platforms for research, startups and cultural heritage.",
+    "items": {
+      "REAL-EI": "Real Estate Intelligence: platform and AI analysis of technical documents.",
+      "IMP-ACTIVE": "Web app with AI for producing social-impact evaluation questionnaires.",
+      "Cata-LOH": "Search and visualisation of historical school catalogues.",
+      "Materialità Scolastica": "Research centre on school materiality and cultural heritage.",
+      "Beautiful Suite": "The React components I reuse across these websites, collected, generic and ready to download.",
+      "My Music Space": "A personal music website."
+    }
+  },
+  "experience": {
+    "title": "Experience",
+    "items": [
+      { "when": "Jul 2026 – present", "role": "Co-founder · Technical lead & designer", "where": "REAL-EI, startup incubated at 2i3T (University of Turin)",
+        "text": "Software architecture and full-stack development of the web platform; AI solutions for the automatic analysis of technical documentation, experimenting with generative models in proptech." },
+      { "when": "Aug – Oct 2026", "role": "Research fellow", "where": "University of Turin",
+        "text": "“Information extraction and integration from historical texts using GenAI and large-scale data analytics” (Horizon ICOS). Front-end of a web app to search and visualise historical catalogues; automatic data extraction from historical records." },
+      { "when": "Nov 2025 – Mar 2026", "role": "Research fellow", "where": "University of Turin",
+        "text": "“From historical source to source of innovation”: school archives and AI for a generative use of cultural heritage. Front-end of the historical catalogues web app; automatic data extraction from school records." },
+      { "when": "Oct 2025 – Feb 2026", "role": "Research assistant", "where": "Fondazione Collegio Carlo Alberto",
+        "text": "Full-stack web app with integrated AI for the automatic production of evaluation questionnaires (social impact measurement project)." },
+      { "when": "Sep – Dec 2025", "role": "Teaching support", "where": "University of Turin, Department of Earth Sciences",
+        "text": "Full-stack web app for managing the “Collezioni Geologiche in Rete” geological collections." },
+      { "when": "Jun – Sep 2025", "role": "Research fellow", "where": "University of Turin, Department of Economics and Statistics",
+        "text": "Full-stack web app for the automatic production of evaluation questionnaires for the third sector." },
+      { "when": "2023 – 2024", "role": "Research fellow", "where": "University of Turin · funded by Intesa Sanpaolo",
+        "text": "Federated Learning Named Entity Recognition for anti-money-laundering: synthetic datasets and entity resolution of joint account holders." },
+      { "when": "2022 – 2023", "role": "Research fellow", "where": "University of Turin · funded by the Ministry of Justice",
+        "text": "NEXT-GENERATION UPP, legal informatics: scraping of legal texts, automatic classification of judgments, alignment of case-law taxonomies." }
+    ]
+  },
+  "education": {
+    "title": "Education",
+    "items": [
+      { "degree": "MSc in Artificial Intelligence", "where": "University of Turin", "year": "2025", "grade": "109/110" },
+      { "degree": "BSc in Computer Science", "where": "University of Turin", "year": "2021", "grade": "97/110" }
+    ]
+  },
+  "skills": {
+    "title": "Skills",
+    "groups": [
+      { "name": "Languages", "items": ["Java", "Python", "JavaScript", "C", "PHP", "SQL"] },
+      { "name": "Web & backend", "items": ["React", "Next.js", "Vue.js", "Node.js", "Java Spring", "Microservices"] },
+      { "name": "AI & research", "items": ["Agentic AI", "Knowledge Management", "Generative AI / LLMs", "NLP", "Machine & Deep Learning", "Seq2Seq fine-tuning", "Prompt engineering"] },
+      { "name": "Spoken", "items": ["Italian (native)", "English (C1)"] }
+    ]
+  },
+  "publications": { "title": "Publications", "accepted": "accepted" },
+  "contact": {
+    "title": "Let’s work together",
+    "text": "Web platforms, AI for documents and knowledge, research collaborations: write me an email."
+  }
+}

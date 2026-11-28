@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "title": "Michele Colombino (aamshaegar) · Full Stack AI Developer",
+    "description": "Ricercatore, AI engineer e sviluppatore full-stack a Torino. Knowledge Management, Agentic AI, Generative AI e piattaforme web."
+  },
+  "nav": { "work": "Progetti", "experience": "Esperienze", "skills": "Competenze", "publications": "Pubblicazioni", "contact": "Contatti", "language": "Lingua" },
+  "footer": { "builtWith": "realizzato con" },
+  "hero": {
+    "kicker": "Full Stack AI Developer",
+    "aka": "alias",
+    "intro": "Ricercatore, AI engineer e sviluppatore full-stack a Torino. Progetto e sviluppo applicazioni web e soluzioni basate sull’intelligenza artificiale — Java, Python e microservizi Spring lato back end, React, Vue e Next.js lato front end. La mia ricerca si concentra su <b>Knowledge Management e Agentic AI</b>: sistemi intelligenti e agenti autonomi che organizzano, ricercano e valorizzano la conoscenza.",
+    "email": "Scrivimi",
+    "websites": "Siti che ho realizzato",
+    "openPhoto": "Apri la foto",
+    "scroll": "Scorri in basso"
+  },
+  "stats": [
+    ["8+", "incarichi di ricerca e sviluppo"],
+    ["6", "pubblicazioni"],
+    ["LM in IA", "Università di Torino"]
+  ],
+  "websites": {
+    "title": "Siti che ho realizzato",
+    "subtitle": "Piattaforme per la ricerca, le startup e il patrimonio culturale.",
+    "items": {
+      "REAL-EI": "Real Estate Intelligence: piattaforma e analisi AI di documenti tecnici.",
+      "IMP-ACTIVE": "Web app con AI per la produzione di questionari di valutazione dell’impatto sociale.",
+      "Cata-LOH": "Ricerca e visualizzazione di cataloghi scolastici storici.",
+      "Materialità Scolastica": "Centro di ricerca sulla materialità scolastica e il patrimonio culturale.",
+      "Beautiful Suite": "I componenti React che riuso in questi siti, raccolti, generici e pronti da scaricare.",
+      "My Music Space": "Un sito personale dedicato alla musica."
+    }
+  },
+  "experience": {
+    "title": "Esperienze",
+    "items": [
+      { "when": "Lug 2026 – oggi", "role": "Co-founder · Responsabile tecnico e designer", "where": "REAL-EI, startup incubata presso 2i3T (Università di Torino)",
+        "text": "Architettura software e sviluppo full-stack della piattaforma web; soluzioni di intelligenza artificiale per l’analisi automatica della documentazione tecnica, con la sperimentazione di modelli generativi nel settore proptech." },
+      { "when": "Ago – Ott 2026", "role": "Borsista di ricerca", "where": "Università di Torino",
+        "text": "“Estrazione e integrazione di informazioni da testi storici usando GenAI e large scale data analytics” (Horizon ICOS). Front-end di una web app per la ricerca e la visualizzazione di cataloghi storici; estrazione automatica di dati da record storici." },
+      { "when": "Nov 2025 – Mar 2026", "role": "Borsista di ricerca", "where": "Università di Torino",
+        "text": "“Da fonte storica a fonte di innovazione”: archivi scolastici e intelligenza artificiale per una fruizione generativa del patrimonio culturale. Front-end della web app dei cataloghi storici; estrazione automatica di dati da record scolastici." },
+      { "when": "Ott 2025 – Feb 2026", "role": "Research assistant", "where": "Fondazione Collegio Carlo Alberto",
+        "text": "Web app full-stack con AI integrata per la produzione automatica di questionari valutativi (progetto di misurazione dell’impatto sociale)." },
+      { "when": "Set – Dic 2025", "role": "Supporto alla didattica", "where": "Università di Torino, Dipartimento di Scienze della Terra",
+        "text": "Web app full-stack per la gestione delle collezioni geologiche “Collezioni Geologiche in Rete”." },
+      { "when": "Giu – Set 2025", "role": "Borsista di ricerca", "where": "Università di Torino, Dipartimento di Economia e Statistica",
+        "text": "Web app full-stack per la produzione automatica di questionari valutativi per il terzo settore." },
+      { "when": "2023 – 2024", "role": "Borsista di ricerca", "where": "Università di Torino · finanziato da Intesa Sanpaolo",
+        "text": "Federated Learning Named Entity Recognition per l’antiriciclaggio: dataset sintetici ed entity resolution dei cointestatari di conti." },
+      { "when": "2022 – 2023", "role": "Borsista di ricerca", "where": "Università di Torino · finanziato dal Ministero della Giustizia",
+        "text": "NEXT-GENERATION UPP, informatica giuridica: scraping di testi giuridici, classificazione automatica di sentenze, allineamento di tassonomie giurisprudenziali." }
+    ]
+  },
+  "education": {
+    "title": "Formazione",
+    "items": [
+      { "degree": "Laurea magistrale in Intelligenza Artificiale", "where": "Università di Torino", "year": "2025", "grade": "109/110" },
+      { "degree": "Laurea triennale in Informatica", "where": "Università di Torino", "year": "2021", "grade": "97/110" }
+    ]
+  },
+  "skills": {
+    "title": "Competenze",
+    "groups": [
+      { "name": "Linguaggi", "items": ["Java", "Python", "JavaScript", "C", "PHP", "SQL"] },
+      { "name": "Web e backend", "items": ["React", "Next.js", "Vue.js", "Node.js", "Java Spring", "Microservizi"] },
+      { "name": "AI e ricerca", "items": ["Agentic AI", "Knowledge Management", "Generative AI / LLM", "NLP", "Machine e Deep Learning", "Fine-tuning Seq2Seq", "Prompt engineering"] },
+      { "name": "Lingue", "items": ["Italiano (madrelingua)", "Inglese (C1)"] }
+    ]
+  },
+  "publications": { "title": "Pubblicazioni", "accepted": "accettato" },
+  "contact": {
+    "title": "Lavoriamo insieme",
+    "text": "Piattaforme web, AI per documenti e conoscenza, collaborazioni di ricerca: scrivimi una email."
+  }
+}
